@@ -7,7 +7,6 @@ export default defineConfig(
   tseslint.configs.recommendedTypeChecked,
   {
     ignores: ["dist", "node_modules", "eslint.config.mjs"],
-
   },
   {
     languageOptions: {
@@ -17,6 +16,7 @@ export default defineConfig(
     },
     rules: {
       //"no-console": "error"
-    }
+      "dot-notation": "error",
+    },
   },
 );
