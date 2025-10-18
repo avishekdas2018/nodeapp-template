@@ -1,5 +1,3 @@
-function Welcome(name: string) {
-  return name;
-}
+import { Config } from "./config";
 
-Welcome("Avishek");
+console.log(Config.PORT);
